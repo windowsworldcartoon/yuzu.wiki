@@ -1,0 +1,4 @@
+*  Welcome to the yuzu wiki!
+
+
+yuzu is designed to function on multiple operating systems, including Windows, Linux, and macOS. While the core emulator code is largely shared, there can be performance and stability differences across platforms. Windows users generally benefit from wider driver support, while Linux users might find advantages in system customization allowing for optimal performance. macOS support is constantly improving, but may lag slightly behind the other platforms in terms of feature parity and testing. This wiki provides dedicated sections for each operating system, outlining installation steps, recommended configurations, and specific troubleshooting for common issues.
